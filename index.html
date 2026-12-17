@@ -33,7 +33,11 @@
   <link rel="preload" href="vgd-logo-ondark.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-name="Gunavant Patel" data-title="Chief Technology Officer (CTO)" data-company="VGD Technologies"
+  data-phone="+919898370712" data-phone-display="+91 98983 70712" data-email="info@vgdtechnologies.com"
+  data-website="www.vgdtechnologies.com"
+  data-address="415, Fortune Business Hub|Science City Rd, Thaltej|Ahmedabad, Gujarat 380060|India"
+  data-tagline="Innovation Beyond Limits" data-image-name="gunavant-patel-vgd.png" data-logo="vgd-logo-ondark.svg">
   <main class="card">
     <header class="identity">
       <img class="logo" src="vgd-logo-ondark.svg" width="692" height="122" alt="VGD Technologies" fetchpriority="high">
@@ -45,7 +49,7 @@
     </header>
 
     <nav class="actions" aria-label="Contact actions">
-      <a class="btn btn-primary" href="gunavant-patel.vcf" type="text/vcard">
+      <a class="btn btn-primary" id="save-contact" href="gunavant-patel.vcf" type="text/vcard">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <circle cx="9" cy="8" r="2.7" fill="none" stroke="currentColor" stroke-width="1.8"/>
           <path d="M4.2 18.2c.55-2.7 2.45-4.2 4.8-4.2s4.25 1.5 4.8 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -53,6 +57,14 @@
         </svg>
         <span>Save Contact</span>
       </a>
+      <button class="btn btn-secondary" type="button" id="save-image">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="8.6" cy="9.6" r="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="m4.5 17 4.8-4.6 3.4 3.2 2.6-2.4 4.2 3.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+        <span>Save as Image</span>
+      </button>
       <a class="btn btn-secondary" href="https://wa.me/919898370712?text=Hi%20Gunavant%2C%20we%20met%20at%20the%20Industrial%20Expo." target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="M12 18.6a6.6 6.6 0 1 0-5.7-3.3L5 19.3l3.8-1.2A6.6 6.6 0 0 0 12 18.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
@@ -87,6 +99,7 @@
         <span>Directions</span>
       </a>
     </nav>
+    <p class="save-status" id="save-image-status" role="status" aria-live="polite"></p>
 
     <address class="facts">
       <a class="fact-place" href="https://www.google.com/maps/search/?api=1&amp;query=415%2C%20Fortune%20Business%20Hub%2C%20Science%20City%20Rd%2C%20Thaltej%2C%20Ahmedabad%2C%20Gujarat%20380060%2C%20India" target="_blank" rel="noopener noreferrer">
@@ -101,5 +114,6 @@
       <a class="fact" href="https://www.vgdtechnologies.com" target="_blank" rel="noopener noreferrer">www.vgdtechnologies.com</a>
     </address>
   </main>
+  <script src="card.js" defer></script>
 </body>
 </html>

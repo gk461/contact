@@ -235,3 +235,24 @@ h1 {
     transition: none;
   }
 }
+
+button.btn {
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  font-family: var(--font);
+}
+
+.save-status {
+  margin: 0.6rem 0 0;
+  min-height: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.save-status:empty {
+  display: none;
+}
