@@ -1,0 +1,237 @@
+:root {
+  --navy: #1a1f3b;
+  --navy-deep: #003366;
+  --green: #3acc83;
+  --text: #ffffff;
+  --muted: #c5d0e0;
+  --soft: #e8eef6;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--navy);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse 90% 48% at 50% -8%, rgba(0, 51, 102, 0.95), transparent 62%),
+    var(--navy);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--green);
+}
+
+.card {
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding:
+    max(1.05rem, env(safe-area-inset-top))
+    max(1.25rem, env(safe-area-inset-right))
+    max(1.15rem, env(safe-area-inset-bottom))
+    max(1.25rem, env(safe-area-inset-left));
+}
+
+.logo {
+  display: block;
+  width: min(100%, 17.5rem);
+  height: auto;
+  margin: 0.15rem auto 1rem;
+}
+
+.identity {
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 7vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.role {
+  margin: 0.45rem 0 0;
+  color: var(--green);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.company {
+  margin: 0.15rem 0 0;
+  color: var(--soft);
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+
+.tagline {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.rule {
+  width: 2.75rem;
+  height: 2px;
+  margin: 0.8rem auto 0;
+  border-radius: 1px;
+  background: var(--green);
+}
+
+.actions {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  min-height: 3.5rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  color: inherit;
+  font: 600 1.05rem/1.2 var(--font);
+  letter-spacing: -0.011em;
+  text-align: center;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.btn svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+}
+
+.btn-primary {
+  background: var(--green);
+  color: var(--navy);
+}
+
+.btn-secondary {
+  background: rgba(0, 51, 102, 0.72);
+  border-color: rgba(58, 204, 131, 0.45);
+  color: var(--text);
+}
+
+.btn:focus-visible,
+.fact:focus-visible,
+.fact-place:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.btn-primary:active {
+  background: #2fbf78;
+}
+
+.btn-secondary:active {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--navy);
+}
+
+@media (hover: hover) {
+  .btn-primary:hover {
+    background: #49d48f;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--green);
+    background: rgba(58, 204, 131, 0.14);
+  }
+}
+
+.facts {
+  margin-top: 1rem;
+  padding: 0.85rem 0.9rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(0, 51, 102, 0.4);
+  font-style: normal;
+}
+
+.kicker {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--green);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.fact-place,
+.fact {
+  color: var(--soft);
+  text-decoration: none;
+}
+
+.fact-place {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.fact {
+  display: block;
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.fact-place:active,
+.fact:active,
+.fact-place:hover,
+.fact:hover {
+  color: var(--green);
+}
+
+@media (min-width: 640px) {
+  .card {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+    padding: 2rem 1.5rem 1.6rem;
+    border: 1px solid rgba(58, 204, 131, 0.22);
+    border-radius: 28px;
+    background: rgba(8, 12, 28, 0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
